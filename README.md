@@ -24,7 +24,7 @@ whoami:
   hoje:       Cibersegurança e inteligência de dados em autarquia federal da saúde
   método:     emular → observar → detectar → validar → endurecer → repetir
   linguagem:  MITRE ATT&CK · Sigma · YARA · DFIR · Threat Intel
-  certs:      Harvard · CEH · CHFI · OSCP (em andamento)
+  certs:      Harvard · CEH · CHFI
   base:       Palmas, TO — Brasil 🇧🇷
 ```
 
@@ -178,7 +178,7 @@ Cada ferramenta abaixo cobre uma etapa desse ciclo. Juntas, elas formam um labor
 <summary>🇺🇸 <b>English</b></summary>
 <br/>
 
-**Purple Team operator from Brazil.** I work where offense meets defense: I emulate real adversary TTPs, measure what the SOC actually sees, and when it doesn't, I write the missing detection and prove it fires. Harvard-certified, CEH, CHFI, OSCP in progress, postgraduate in Cybersecurity, and an AI engineer. Currently responsible for cybersecurity and data intelligence at a federal healthcare regulatory body.
+**Purple Team operator from Brazil.** I work where offense meets defense: I emulate real adversary TTPs, measure what the SOC actually sees, and when it doesn't, I write the missing detection and prove it fires. Harvard-certified, CEH, CHFI, postgraduate in Cybersecurity, and an AI engineer. Currently responsible for cybersecurity and data intelligence at a federal healthcare regulatory body.
 
 I also build the tooling: SIEM, DFIR, threat intel and ML-based detection, all open source and built with Brazilian context in mind (LGPD, CPF/CNPJ). Stars, issues and PRs are welcome.
 
