@@ -34,12 +34,24 @@ Também construo o ferramental: SIEM, forense, threat intel e detecção com mac
 
 ---
 
+### 📡 Detecções ao vivo
+
+Cada quadrado aceso é uma técnica do ATT&CK que eu detecto com uma regra testada. Os números e o mapa se atualizam sozinhos a cada regra nova no [**detections**](https://github.com/janderik/detections).
+
+<a href="https://janderik.github.io/detections/"><img src="https://raw.githubusercontent.com/janderik/detections/main/coverage/coverage.svg" alt="Cobertura de detecção no MITRE ATT&CK" width="100%"/></a>
+
+<a href="https://github.com/janderik/detections"><img src="https://raw.githubusercontent.com/janderik/detections/main/coverage/latest.svg" alt="Últimas detecções publicadas" width="100%"/></a>
+
+<p align="center"><a href="https://janderik.github.io/detections/"><b>Mapa interativo</b></a> · <a href="https://github.com/janderik/detections"><b>Regras e testes</b></a></p>
+
+---
+
 ### 🟣 O ciclo
 
 ```mermaid
 flowchart LR
     A["🔴 Emular<br/>vuln-forge"] --> B["📡 Coletar<br/>SentinelEye"]
-    B --> C["🔵 Detectar<br/>Sigma · YARA · LogSentinel"]
+    B --> C["🔵 Detectar<br/>detections · LogSentinel"]
     C --> D["🧪 Validar<br/>sigma-tester · yara-tester"]
     D --> E["🛡️ Responder<br/>Forensis"]
     E --> F["📚 Aprender<br/>ThreatPulse"]
@@ -108,6 +120,7 @@ Cada ferramenta abaixo cobre uma etapa desse ciclo. Juntas, elas formam um labor
 
 | Ferramenta | Lado | O que resolve |
 |---|:---:|---|
+| [**detections**](https://github.com/janderik/detections) | 🟣 | Regras Sigma testadas a cada commit, com mapa de cobertura do ATT&CK v20 |
 | [**vuln-forge**](https://github.com/janderik/vuln-forge) | 🔴 | Reconhecimento de portas, serviços e falhas web, com correlação de CVEs |
 | [**ioc-extractor**](https://github.com/janderik/ioc-extractor) | 🔵 | Extrai IOCs (IPs, domínios, URLs, hashes, CVEs, tokens) de qualquer texto, inclusive *defanged* |
 | [**sigma-tester**](https://github.com/janderik/sigma-tester) | 🟣 | Testa regras Sigma antes de irem para produção: regra sem teste não sobe |
@@ -156,21 +169,6 @@ Cada ferramenta abaixo cobre uma etapa desse ciclo. Juntas, elas formam um labor
     </td>
   </tr>
 </table>
-
----
-
-### 📊 Atividade
-
-<p align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=janderik&show_icons=true&theme=radical&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=A78BFA&icon_color=DB2777" alt="GitHub stats"/>
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=janderik&layout=compact&langs_count=6&theme=radical&hide_border=true&bg_color=0d1117&title_color=A78BFA" alt="Top languages"/>
-</p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/janderik/janderik/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/janderik/janderik/output/pacman-contribution-graph.svg">
-  <img alt="Gráfico de contribuições em Pac-Man" src="https://raw.githubusercontent.com/janderik/janderik/output/pacman-contribution-graph.svg" width="100%">
-</picture>
 
 ---
 
